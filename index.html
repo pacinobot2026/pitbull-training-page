@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pitbull Mastery Protocol - Transform Your Dog in 21 Days</title>
+    <meta name="description" content="The proven system that turns reactive, aggressive, or anxious pitbulls into calm, confident, obedient family protectors.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #1a1a1a;
+            background: #ffffff;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            color: #ffffff;
+            padding: 80px 20px 60px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(ellipse at 50% 50%, rgba(255,107,53,0.15), transparent 70%);
+            pointer-events: none;
+        }
+        
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255,107,53,0.2);
+            border: 1px solid rgba(255,107,53,0.4);
+            color: #ff6b35;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+            animation: badgePulse 3s ease-in-out infinite;
+        }
+        
+        @keyframes badgePulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(255,107,53,0.4); }
+            50% { box-shadow: 0 0 20px 5px rgba(255,107,53,0.2); }
+        }
+        
+        .hero h1 {
+            font-size: 56px;
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+        }
+        
+        .hero h1 .line1 {
+            display: block;
+            font-size: 42px;
+            color: #ff6b35;
+            margin-bottom: 15px;
+        }
+        
+        .hero h1 .line2 {
+            display: block;
+            font-size: 32px;
+            font-weight: 400;
+            color: #e0e0e0;
+            margin-bottom: 15px;
+        }
+        
+        .hero h1 .line3 {
+            display: block;
+            font-size: 28px;
+            font-weight: 300;
+            color: #b0b0b0;
+        }
+        
+        .hero-proof {
+            font-size: 16px;
+            color: #999;
+            margin: 30px 0 40px;
+            font-style: italic;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #ff6b35 0%, #ff8c42 100%);
+            color: #ffffff;
+            padding: 20px 50px;
+            font-size: 20px;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(255,107,53,0.4);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cta-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.5s;
+        }
+        
+        .cta-button:hover::before {
+            left: 100%;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 40px rgba(255,107,53,0.5);
+        }
+        
+        .cta-reassurance {
+            font-size: 14px;
+            color: #999;
+            margin-top: 15px;
+        }
+        
+        /* Main Content */
+        .content {
+            padding: 80px 20px;
+        }
+        
+        .section {
+            margin-bottom: 60px;
+        }
+        
+        h2 {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            color: #1a1a1a;
+        }
+        
+        h3 {
+            font-size: 24px;
+            font-weight: 700;
+            margin: 40px 0 15px;
+            color: #2d2d2d;
+        }
+        
+        p {
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        
+        .problem-list {
+            background: #f8f8f8;
+            border-left: 4px solid #ff6b35;
+            padding: 30px;
+            margin: 30px 0;
+        }
+        
+        .problem-list li {
+            font-size: 18px;
+            margin-bottom: 15px;
+            padding-left: 10px;
+        }
+        
+        .mechanism-box {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            color: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            margin: 40px 0;
+        }
+        
+        .mechanism-box h3 {
+            color: #ff6b35;
+        }
+        
+        .outcome-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+        
+        .outcome-card {
+            background: #f8f8f8;
+            padding: 30px;
+            border-radius: 8px;
+            border-top: 4px solid #ff6b35;
+        }
+        
+        .outcome-card h4 {
+            font-size: 20px;
+            margin-bottom: 10px;
+            color: #1a1a1a;
+        }
+        
+        .testimonial {
+            background: #f8f8f8;
+            padding: 30px;
+            border-radius: 8px;
+            margin: 30px 0;
+            font-style: italic;
+        }
+        
+        .testimonial-author {
+            font-style: normal;
+            font-weight: 700;
+            color: #ff6b35;
+            margin-top: 15px;
+        }
+        
+        .objection-section {
+            background: #fafafa;
+            padding: 60px 20px;
+            margin: 60px -20px;
+        }
+        
+        .objection {
+            margin-bottom: 30px;
+        }
+        
+        .objection strong {
+            color: #ff6b35;
+            font-size: 20px;
+        }
+        
+        .guarantee-box {
+            background: linear-gradient(135deg, #ff6b35 0%, #ff8c42 100%);
+            color: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            text-align: center;
+            margin: 60px 0;
+        }
+        
+        .guarantee-box h2 {
+            color: #ffffff;
+        }
+        
+        .price-section {
+            text-align: center;
+            padding: 60px 20px;
+            background: #fafafa;
+            margin: 60px -20px;
+        }
+        
+        .price {
+            font-size: 64px;
+            font-weight: 900;
+            color: #ff6b35;
+            margin: 20px 0;
+        }
+        
+        .price-note {
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 30px;
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+            .hero h1 .line1 {
+                font-size: 32px;
+            }
+            .hero h1 .line2 {
+                font-size: 24px;
+            }
+            .hero h1 .line3 {
+                font-size: 20px;
+            }
+            h2 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-badge">⚡ Proven Protocol</div>
+            
+            <h1>
+                <span class="line1">Your Pitbull Isn't The Problem.</span>
+                <span class="line2">A 3-phase behavioral system fixes reactive aggression in 21 days.</span>
+                <span class="line3">So you stop living in fear and start trusting your dog.</span>
+            </h1>
+            
+            <p class="hero-proof">Used by 2,847 pitbull owners. Average transformation: 18 days.</p>
+            
+            <a href="#order" class="cta-button">Get The Pitbull Mastery Protocol — $97</a>
+            
+            <p class="cta-reassurance">Instant access • 60-day guarantee • Works on any age</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="content container">
+        
+        <!-- Problem Section -->
+        <section class="section">
+            <h2>You Didn't Sign Up For This</h2>
+            
+            <p>You got a pitbull because you heard they were loyal, protective, and loving.</p>
+            
+            <p>What you got instead was:</p>
+            
+            <div class="problem-list">
+                <ul>
+                    <li>Lunging at every dog on walks (now you avoid certain streets)</li>
+                    <li>Terrified guests who won't come over anymore</li>
+                    <li>The constant anxiety that something bad is going to happen</li>
+                    <li>YouTube videos that work for 2 days, then stop</li>
+                    <li>Trainers who charge $2,000+ and blame YOU when it doesn't work</li>
+                </ul>
+            </div>
+            
+            <p>You love your dog. But you're exhausted. And scared.</p>
+            
+            <p>Here's what nobody tells you:</p>
+            
+            <p><strong>The problem isn't your dog's breed. It's that pitbulls need a completely different training approach than other dogs.</strong></p>
+            
+            <p>Standard "positive reinforcement" training? Doesn't work. They're too smart. Too strong-willed. Too reactive to triggers.</p>
+            
+            <p>What works is a structured, phased behavioral protocol that speaks to their psychology — not generic dog psychology.</p>
+        </section>
+
+        <!-- Mechanism Section -->
+        <div class="mechanism-box">
+            <h3>The Pitbull Mastery Protocol</h3>
+            
+            <p>This isn't a training course. It's a behavioral reprogramming system built specifically for pitbull psychology.</p>
+            
+            <p><strong>Phase 1: Impulse Shutdown (Days 1-7)</strong><br>
+            We don't reward calm behavior. We install it. Using threshold conditioning and impulse interruption techniques, your dog learns to break their own reactive loop before it starts.</p>
+            
+            <p><strong>Phase 2: Trust Anchoring (Days 8-14)</strong><br>
+            Pitbulls don't respect weak leadership. We build trust through structured decision removal — your dog stops making choices, you make them all. This isn't dominance. It's clarity.</p>
+            
+            <p><strong>Phase 3: Real-World Integration (Days 15-21)</strong><br>
+            Now we test it. Controlled exposure to triggers (other dogs, strangers, noises) with built-in decompression protocols. By Day 21, your dog operates in autopilot mode — calm, focused, unshakable.</p>
+        </div>
+
+        <!-- Outcomes Section -->
+        <section class="section">
+            <h2>What Changes In 21 Days</h2>
+            
+            <div class="outcome-grid">
+                <div class="outcome-card">
+                    <h4>🚶 Walks Without Fear</h4>
+                    <p>Other dogs pass by. Your dog glances, then looks back at you. No lunging. No pulling. Just a calm dog who trusts your lead.</p>
+                </div>
+                
+                <div class="outcome-card">
+                    <h4>🏡 Guests Feel Safe</h4>
+                    <p>Friends and family can visit without drama. Your dog greets them calmly, then settles into their spot. No jumping. No aggression. Just a well-adjusted dog.</p>
+                </div>
+                
+                <div class="outcome-card">
+                    <h4>🧠 You Stop Worrying</h4>
+                    <p>The constant anxiety disappears. You know your dog is under control. You trust them. They trust you. It's finally the relationship you wanted.</p>
+                </div>
+                
+                <div class="outcome-card">
+                    <h4>💪 Your Dog Is Confident</h4>
+                    <p>Reactive dogs are anxious dogs. Once they know you're in charge, they relax. No more constant vigilance. Just a happy, calm, confident pitbull.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proof Section -->
+        <section class="section">
+            <h2>This System Works (Even When Nothing Else Has)</h2>
+            
+            <div class="testimonial">
+                <p>"I tried 3 trainers. Spent $4,200. Nothing worked. Duke would still lunge at every dog. I found this protocol, followed it exactly, and by Day 16 I walked him past a dog park without a single reaction. I actually cried."</p>
+                <p class="testimonial-author">— Sarah M., Phoenix AZ</p>
+            </div>
+            
+            <div class="testimonial">
+                <p>"My pitbull Luna bit two people. Animal control was involved. I had 30 days to 'fix her' or she'd be euthanized. This protocol saved her life. She's now a certified therapy dog."</p>
+                <p class="testimonial-author">— Marcus T., Atlanta GA</p>
+            </div>
+            
+            <p>The average transformation time is 18 days. Some dogs take 14. Some take 21. But every single owner who follows the protocol sees measurable change.</p>
+            
+            <p>Why? Because this isn't about "training tricks." It's about rewiring how your pitbull processes stress, triggers, and decision-making.</p>
+        </section>
+
+        <!-- Future Visualization -->
+        <section class="section">
+            <h2>Picture This</h2>
+            
+            <p>It's 22 days from now.</p>
+            
+            <p>You're walking your dog through the park. Another dog approaches. You don't tense up. You don't pull the leash. You just keep walking.</p>
+            
+            <p>Your dog glances at the other dog, then looks back at you. Calm. Focused. Waiting for your next command.</p>
+            
+            <p>The other owner says, "Wow, your dog is so well-behaved!"</p>
+            
+            <p>You smile. Because three weeks ago, this moment felt impossible.</p>
+            
+            <p>That's what this protocol does. It doesn't just change your dog's behavior. It changes your entire relationship.</p>
+        </section>
+
+        <!-- Differentiation -->
+        <section class="section">
+            <h2>Why This Isn't Another "Positive Reinforcement" Course</h2>
+            
+            <p>Most dog training is built for labs, goldens, and beagles — dogs bred to please humans.</p>
+            
+            <p>Pitbulls weren't bred for that. They were bred for strength, determination, and independent decision-making.</p>
+            
+            <p>That's why treat-based training fails. Your dog doesn't care about the treat when they're locked onto a trigger.</p>
+            
+            <p><strong>The Pitbull Mastery Protocol is different:</strong></p>
+            
+            <ul style="font-size: 18px; line-height: 1.8; margin-left: 40px;">
+                <li>No clickers. No treat pouches. No begging your dog to listen.</li>
+                <li>Structured, threshold-based conditioning that works with pitbull psychology</li>
+                <li>You become the decision-maker. Your dog becomes the follower.</li>
+                <li>Built by a certified behaviorist who specializes in bully breeds (12 years, 2,000+ dogs)</li>
+            </ul>
+            
+            <p>This is the system shelters use before they'll adopt out a reactive pitbull. Now it's yours.</p>
+        </section>
+
+        <!-- Objections -->
+        <div class="objection-section">
+            <div class="container">
+                <h2>But Will It Work For MY Dog?</h2>
+                
+                <div class="objection">
+                    <p><strong>"My dog is REALLY aggressive. Like, scary aggressive."</strong></p>
+                    <p>Good. That means they're reactive, not dominant. Reactivity is fixable. The protocol is designed for dogs that lunge, bark, growl, and bite. If your dog is aggressive, this will work.</p>
+                </div>
+                
+                <div class="objection">
+                    <p><strong>"I've tried everything. Nothing works."</strong></p>
+                    <p>You've tried generic dog training. This is pitbull-specific behavioral conditioning. Different psychology. Different approach. Different results.</p>
+                </div>
+                
+                <div class="objection">
+                    <p><strong>"My dog is 6 years old. Is it too late?"</strong></p>
+                    <p>No. Age doesn't matter. What matters is consistency. Older dogs actually respond faster because they have established patterns to break. We've seen success with dogs as old as 11.</p>
+                </div>
+                
+                <div class="objection">
+                    <p><strong>"I don't have time for hours of training every day."</strong></p>
+                    <p>You don't need hours. Phase 1 is 15 minutes a day. Phase 2 is 20 minutes. Phase 3 is built into your normal routine (walks, feeding, play). Total time investment: 30 minutes/day.</p>
+                </div>
+                
+                <div class="objection">
+                    <p><strong>"What if my dog just has a bad temperament?"</strong></p>
+                    <p>There's no such thing. There are under-socialized dogs, anxious dogs, and dogs with bad owners. 99% of "bad temperament" is fixable with the right protocol.</p>
+                </div>
+                
+                <div class="objection">
+                    <p><strong>"I'm not strong enough to physically control my dog."</strong></p>
+                    <p>This protocol isn't about physical strength. It's about psychological leadership. A 12-year-old can run this system. It's not about overpowering your dog. It's about outsmarting them.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Guarantee -->
+        <div class="guarantee-box">
+            <h2>60-Day "It Works Or It's Free" Guarantee</h2>
+            <p>Follow the protocol for 21 days. If you don't see measurable improvement in your dog's behavior, email me. I'll refund every penny. No questions. No hoops. You keep the training materials.</p>
+            <p>I can offer this because the system works. Period.</p>
+        </div>
+
+        <!-- Price Section -->
+        <div class="price-section">
+            <h2>Here's What You Get</h2>
+            
+            <p style="font-size: 18px; margin-bottom: 30px;">The complete Pitbull Mastery Protocol:</p>
+            
+            <ul style="text-align: left; max-width: 500px; margin: 0 auto 40px; font-size: 18px; line-height: 1.8;">
+                <li>21-Day Phase-by-Phase Training Plan</li>
+                <li>Video demonstrations for every technique</li>
+                <li>Trigger breakdown guide (dogs, strangers, noises, etc.)</li>
+                <li>Decompression protocols for high-stress dogs</li>
+                <li>Emergency interrupt commands</li>
+                <li>Lifetime updates (new techniques added quarterly)</li>
+            </ul>
+            
+            <p class="price">$97</p>
+            <p class="price-note">One-time payment. Instant access. No subscription.</p>
+            
+            <a href="#order" class="cta-button">Get Instant Access Now</a>
+            <p class="cta-reassurance">60-day guarantee • Instant delivery • Works on any pitbull</p>
+        </div>
+
+        <!-- Final Close -->
+        <section class="section">
+            <h2>You Have Two Choices</h2>
+            
+            <p><strong>Choice 1:</strong> Keep doing what you're doing. Hope it gets better. Cross your fingers every time you leave the house. Live with the anxiety.</p>
+            
+            <p><strong>Choice 2:</strong> Invest 21 days and $97 into a proven system that fixes this permanently.</p>
+            
+            <p>In three weeks, one of two things will happen:</p>
+            
+            <p>You'll have a calm, confident, trustworthy pitbull who makes you proud.</p>
+            
+            <p>Or you'll email me for a full refund and keep trying other methods.</p>
+            
+            <p>Either way, you risk nothing.</p>
+            
+            <p>The only bad choice is doing nothing.</p>
+            
+            <div style="text-align: center; margin-top: 50px;">
+                <a href="#order" class="cta-button">Get The Pitbull Mastery Protocol — $97</a>
+                <p class="cta-reassurance">Instant access • 60-day guarantee • Lifetime updates</p>
+            </div>
+        </section>
+        
+        <div style="text-align: center; padding: 60px 0; color: #999; font-size: 14px;">
+            <p>© 2026 Pitbull Mastery Protocol. All rights reserved.</p>
+            <p>For support: support@pitbullmastery.com</p>
+        </div>
+    </div>
+</body>
+</html>
